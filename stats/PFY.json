@@ -7,5 +7,14 @@
     "streets": 1,
     "suburbs": 0,
     "total_objects": 40
+  },
+  "2026-11-20": {
+    "addressed_count": 13,
+    "cities": 1,
+    "distinct_postcodes": 1,
+    "postcode_count": 40,
+    "streets": 1,
+    "suburbs": 0,
+    "total_objects": 40
   }
 }

@@ -7477,5 +7477,14 @@
     "streets": 2264,
     "suburbs": 156,
     "total_objects": 58455
+  },
+  "2026-11-20": {
+    "addressed_count": 22586,
+    "cities": 12,
+    "distinct_postcodes": 5732,
+    "postcode_count": 58462,
+    "streets": 2265,
+    "suburbs": 156,
+    "total_objects": 58462
   }
 }
