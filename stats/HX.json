@@ -7810,5 +7810,14 @@
     "streets": 548,
     "suburbs": 87,
     "total_objects": 8480
+  },
+  "2026-12-04": {
+    "addressed_count": 2414,
+    "cities": 12,
+    "distinct_postcodes": 1980,
+    "postcode_count": 8490,
+    "streets": 548,
+    "suburbs": 88,
+    "total_objects": 8490
   }
 }

@@ -7954,5 +7954,14 @@
     "streets": 542,
     "suburbs": 69,
     "total_objects": 5279
+  },
+  "2026-12-04": {
+    "addressed_count": 2771,
+    "cities": 75,
+    "distinct_postcodes": 1133,
+    "postcode_count": 5279,
+    "streets": 542,
+    "suburbs": 69,
+    "total_objects": 5279
   }
 }
