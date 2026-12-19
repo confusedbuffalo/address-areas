@@ -7828,5 +7828,14 @@
     "streets": 549,
     "suburbs": 88,
     "total_objects": 8492
+  },
+  "2026-12-18": {
+    "addressed_count": 2415,
+    "cities": 12,
+    "distinct_postcodes": 1980,
+    "postcode_count": 8492,
+    "streets": 549,
+    "suburbs": 88,
+    "total_objects": 8492
   }
 }
